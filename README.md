@@ -45,3 +45,6 @@ If a source stalls, switch to another source from the player source menu or Sett
 ## Data
 
 H+ stores watch progress and Continue Watching data locally on your Mac. Use Settings to clear progress, cache, or all saved data.
+<img width="1192" height="813" alt="Screenshot 2026-05-22 at 6 11 03 PM" src="https://github.com/user-attachments/assets/735c7706-e009-4b05-878b-893ec3e5df5b" />
+<img width="1192" height="813" alt="Screenshot 2026-05-22 at 6 11 09 PM" src="https://github.com/user-attachments/assets/75e0ef01-d986-4be9-ae5a-36a2fa9fd333" />
+<img width="1192" height="813" alt="Screenshot 2026-05-22 at 6 11 30 PM" src="https://github.com/user-attachments/assets/23b864ab-6266-41dc-80eb-ef277fae81c5" />
